@@ -1,0 +1,42 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.orig
+
+# Local backups and personal data (keep private notes out of the repo)
+backup/
+backups/
+*.backup
+personal/
+private/
+notes-private.*
+
+# Environment and secrets (this project has none, but just in case)
+.env
+.env.*
+*.pem
+*.key
+
+# Tooling you might add later
+node_modules/
+dist/
+build/
+.cache/
+
+# Archives
+*.zip
+*.tar.gz
