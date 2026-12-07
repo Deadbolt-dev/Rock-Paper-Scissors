@@ -3,6 +3,8 @@
 <head>
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="theme-color" content="#0a0a0f"/>
+  <meta name="color-scheme" content="dark"/>
   <title>Rock Paper Scissors</title>
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet"/>
   <style>
@@ -24,10 +26,15 @@
       background: var(--bg);
       color: var(--text);
       min-height: 100vh;
+      min-height: 100dvh;
       display: flex;
       align-items: center;
       justify-content: center;
-      padding: 1.5rem;
+      padding:
+        max(1rem, env(safe-area-inset-top))
+        max(1rem, env(safe-area-inset-right))
+        max(1rem, env(safe-area-inset-bottom))
+        max(1rem, env(safe-area-inset-left));
       overflow-x: hidden;
     }
 
@@ -515,6 +522,159 @@
     @keyframes fadeIn {
       from { opacity: 0; transform: translateY(14px); }
       to   { opacity: 1; transform: translateY(0); }
+    }
+
+    button, input { touch-action: manipulation; }
+    button { -webkit-tap-highlight-color: transparent; }
+
+    @media (max-width: 600px) {
+      body {
+        align-items: flex-start;
+        overflow-y: auto;
+        -webkit-overflow-scrolling: touch;
+      }
+
+      .page { margin: auto; }
+      #login-page { padding: 0.25rem 0; }
+      .login-header { margin-bottom: 1.25rem; }
+      .login-hands-preview {
+        margin: 1.25rem 0;
+        height: 78px;
+      }
+      .login-hands-preview svg { width: 62px; height: 62px; }
+      .login-card { padding: 1.25rem; }
+
+      .game-header {
+        min-height: 44px;
+        margin-bottom: 0.75rem;
+      }
+      .back-btn {
+        min-height: 44px;
+        padding: 8px 10px;
+      }
+
+      .match-row { gap: 5px; }
+      .match-label {
+        max-width: 56px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      .pips { gap: 4px; }
+      .pip {
+        width: clamp(12px, 3.5vw, 18px);
+        height: clamp(12px, 3.5vw, 18px);
+      }
+
+      .score-strip {
+        gap: 8px;
+        padding: 8px 10px;
+        margin-bottom: 0.75rem;
+      }
+      .arena {
+        grid-template-columns: 1fr 38px 1fr;
+        padding: 1rem 0.5rem;
+        margin-bottom: 0.75rem;
+      }
+      .hand-wrap { min-height: 88px; }
+      .hand-wrap svg { width: 78px; height: 78px; }
+
+      .result-msg {
+        min-height: 24px;
+        margin-bottom: 0.75rem;
+      }
+      .choices {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 8px;
+      }
+      .choice-btn {
+        min-height: 104px;
+        padding: 10px 4px;
+        justify-content: center;
+      }
+      .choice-btn svg { width: 48px; height: 48px; }
+      .reset-btn { min-height: 44px; }
+
+      .overlay-box {
+        max-height: calc(100dvh - 2rem);
+        overflow-y: auto;
+      }
+      .ov-title {
+        font-size: clamp(28px, 9vw, 42px);
+        overflow-wrap: anywhere;
+      }
+    }
+
+    @media (max-width: 380px) {
+      body { padding: 0.75rem; }
+      .login-title { font-size: 42px; }
+      .login-hands-preview svg { width: 56px; height: 56px; }
+      .login-card { padding: 1rem; }
+      .name-input, .start-btn { min-height: 48px; }
+
+      .g-title { font-size: 20px; }
+      .round-info { font-size: 10px; letter-spacing: 0.1em; }
+      .match-label { max-width: 48px; }
+      .score-strip { padding-inline: 6px; }
+      .s-name { font-size: 10px; }
+      .arena { grid-template-columns: 1fr 28px 1fr; }
+      .hand-wrap { min-height: 76px; }
+      .hand-wrap svg { width: 68px; height: 68px; }
+      .choice-btn { min-height: 92px; }
+      .choice-btn svg { width: 42px; height: 42px; }
+      .choice-btn .c-name { font-size: 10px; }
+    }
+
+    @media (max-height: 700px) and (max-width: 600px) {
+      .login-header { margin-bottom: 0.75rem; }
+      .login-badge { margin-bottom: 0.5rem; }
+      .login-title { font-size: 38px; }
+      .login-hands-preview {
+        height: 64px;
+        margin: 0.75rem 0;
+      }
+      .login-hands-preview svg { width: 52px; height: 52px; }
+
+      .game-header { margin-bottom: 0.5rem; }
+      .match-row { margin-bottom: 0.5rem; }
+      .score-strip { margin-bottom: 0.5rem; }
+      .arena {
+        padding-block: 0.5rem;
+        margin-bottom: 0.5rem;
+      }
+      .hand-wrap { min-height: 68px; }
+      .hand-wrap svg { width: 64px; height: 64px; }
+      .result-msg {
+        font-size: 18px;
+        margin-bottom: 0.5rem;
+      }
+      .choices { margin-bottom: 0.5rem; }
+      .choice-btn { min-height: 82px; }
+      .choice-btn svg { width: 38px; height: 38px; }
+    }
+
+    @media (orientation: landscape) and (max-height: 500px) {
+      body { align-items: flex-start; }
+      #login-page { max-width: 420px; }
+      .login-header { margin-bottom: 0.5rem; }
+      .login-hands-preview { display: none; }
+      .login-card { padding: 0.75rem; }
+      .login-title { font-size: 34px; }
+      .game-header { min-height: 36px; }
+      .back-btn { min-height: 36px; }
+      .arena { margin-bottom: 0.25rem; }
+      .result-msg { margin-bottom: 0.25rem; }
+      .choice-btn { min-height: 72px; }
+      .choice-btn svg { width: 34px; height: 34px; }
+      .reset-btn { min-height: 36px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
     }
   </style>
 </head>
