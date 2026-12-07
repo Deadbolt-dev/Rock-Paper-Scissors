@@ -92,20 +92,6 @@ Full details are in [docs/FEATURES.md](docs/FEATURES.md). The rules and timing a
 
 If you want zero third-party requests, download the fonts and host them yourself. See [docs/TECH_STACK.md](docs/TECH_STACK.md).
 
-## Tech stack
-
-| Layer | Choice |
-| --- | --- |
-| Markup | HTML5 |
-| Styling | Plain CSS (custom properties, grid, flexbox, animations) |
-| Logic | Plain JavaScript, no framework |
-| Graphics | Inline SVG `<symbol>` hands |
-| Fonts | Bebas Neue, Rajdhani (Google Fonts) |
-| Hosting | GitHub Pages (inferred from the demo URL) |
-| Build and tests | None |
-
-More in [docs/TECH_STACK.md](docs/TECH_STACK.md).
-
 ## Deploy
 
 The project is a static site. There is nothing to build.
