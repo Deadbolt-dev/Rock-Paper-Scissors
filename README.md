@@ -36,8 +36,6 @@ You play against a bot. The first side to **5 wins** takes the match.
 
 ## Screenshots
 
-> Images are placeholders for now. See the [screenshot checklist](assets/screenshots/README.txt).
-
 <table>
   <tr>
     <td align="center" width="50%">
