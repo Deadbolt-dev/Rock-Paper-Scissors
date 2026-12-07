@@ -154,7 +154,7 @@ The page uses inline scripts and inline event handlers, so it can not run under 
 │   ├── FEATURES.md           Every feature, from the player's view
 │   ├── GAME_LOGIC.md         Rules, bot, match flow and timing
 │   └── TECH_STACK.md         Technologies, fonts and licenses
-├── index.html                The entire game (HTML, CSS, JS)
+├── index.html                The entire game (HTML)
 ├── AUTHORS.md                Creator and credits
 ├── CHANGELOG.md              Version history
 ├── CODE_OF_CONDUCT.md        Community rules
