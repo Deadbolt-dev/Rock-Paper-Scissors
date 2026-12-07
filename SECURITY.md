@@ -15,7 +15,6 @@ Please report security problems **privately**. Do not open a public issue.
 2. Describe the problem, the steps to repeat it, and the browser you used.
 3. Add a screenshot or a short code sample if it helps.
 
-If the form is not available, email **<ADD-SECURITY-EMAIL>** instead.
 
 ### What to expect
 

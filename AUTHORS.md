@@ -2,9 +2,8 @@
 
 ## Creator and maintainer
 
-- **<ADD-AUTHOR-NAME>**
+- **Deadbolt-dev**
   - GitHub: [@deadbolt-dev](https://github.com/deadbolt-dev)
-  - Website / social: <ADD-LINK-HERE>
 
 ## Contributors
 

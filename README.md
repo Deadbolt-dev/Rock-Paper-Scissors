@@ -191,7 +191,7 @@ The project **name, any logo, and the artwork** (banner, screenshots, previews) 
 
 ## Author
 
-Created by **<ADD-AUTHOR-NAME>** ([@deadbolt-dev](https://github.com/deadbolt-dev)). See [AUTHORS.md](AUTHORS.md).
+Created by **Deadbolt-dev** ([@deadbolt-dev](https://github.com/deadbolt-dev)). See [AUTHORS.md](AUTHORS.md).
 
 ## Disclaimer
 

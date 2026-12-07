@@ -31,7 +31,7 @@ The maintainer is responsible for enforcing this code. The maintainer may remove
 
 ## How to report
 
-Email **<ADD-CONTACT-EMAIL>**. All reports are handled privately and with respect. The maintainer will not share the reporter's identity beyond what is needed to resolve the report.
+Use the [private reporting form](https://github.com/Deadbolt-dev/Rock-Paper-Scissors/security/advisories/new). All reports are handled privately and with respect. The maintainer will not share the reporter's identity beyond what is needed to resolve the report.
 
 ## Enforcement steps
 
