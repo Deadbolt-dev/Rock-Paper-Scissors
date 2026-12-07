@@ -14,8 +14,6 @@ Open source under the [Apache License 2.0](LICENSE). Keep the credit. See [NOTIC
 
 ![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![Hosting](https://img.shields.io/badge/hosted%20on-GitHub%20Pages-222222?logo=github&logoColor=white)
 ![Dependencies](https://img.shields.io/badge/dependencies-none-brightgreen.svg)
 ![Build](https://img.shields.io/badge/build%20step-none-brightgreen.svg)
